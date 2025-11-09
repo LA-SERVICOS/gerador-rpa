@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de RPA",
+  "description": "Um aplicativo para gerar Recibos de Pagamento a Autônomo (RPA) de forma rápida e fácil, com cálculo automático de impostos (INSS, IRRF) e armazenamento de dados de prestadores e tomadores para reutilização futura.",
+  "requestFramePermissions": []
+}
